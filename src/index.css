@@ -1,0 +1,19 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, sans-serif;
+  background: #EDE9FE;
+  color: #2E1065;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+}
